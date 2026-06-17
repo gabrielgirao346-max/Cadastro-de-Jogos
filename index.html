@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Jogos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form id="Formulario">
+        <h1>🎮 Cadastro de Jogos</h1>
+
+        <fieldset>
+            <input type="hidden" id="id-jogo">
+
+            <label for="nome">Nome do Jogo:</label>
+            <input 
+            type="text" 
+            placeholder="Red Dead Redemption 2..." 
+            id="nome" 
+            class="caixa_entrada" 
+            required>
+            <br>
+            <br>
+
+            <label for="genero">Gênero:</label>
+            <input 
+            type="text" 
+            placeholder="Ação / RPG / Esporte..." 
+            id="genero" 
+            required>
+
+            <br>
+            <br>
+
+            <label for="plataforma">Plataforma:</label>
+            <input 
+            type="text" 
+            placeholder="PC / PS5 / Xbox / Switch..." 
+            id="plataforma" 
+            required>
+            <br>
+            <br>
+                
+            <button type="submit" id="btn-salvar" class="submit">Cadastrar Jogo</button>
+            <button type="button" id="btn-cancelar" onclick="limparFormulario()" style="display: none;">Cancelar</button>
+            <button type="button" onclick="limparTodoLocalStorage()" class="limpardados">Limpar Tudo</button>
+        </fieldset>
+    </form>
+        
+    <br>
+        
+    <fieldset>
+        <legend>Jogos Cadastrados</legend>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Gênero</th>
+                    <th>Plataforma</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabela-jogos">
+                </tbody>
+        </table>
+    </fieldset>
+    
+    <script src="script.js"></script>
+</body>
+</html>
